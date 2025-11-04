@@ -1,0 +1,93 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f6;
+    color: #333;
+    padding-bottom: 3rem;
+}
+
+header {
+    background-color: #5aa469;
+    color: white;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw + 1rem, 3rem);
+    margin-top: 0;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+form, .pet-card-preview {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+input[list],
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.pet-card-preview {
+    min-height: 300px;
+}
+.pet-card-preview h3 {
+    color: #38a169;
+    font-size: 1.5rem;
+}
+.pet-card-preview hr {
+    border-top: 1px solid #eee;
+    margin: 1rem 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    font-size: 0.9rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+@media (min-width: 900px) {
+    .main-container {
+        grid-template-columns: 1fr 1.5fr;
+        align-items: start;
+    }
+}

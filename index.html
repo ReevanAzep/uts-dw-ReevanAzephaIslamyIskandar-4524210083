@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS DW | Generator Kartu Biodata Hewan Peliharaan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Kartu Biodata Hewan Peliharaan 🐶 Generator</h1>
+        <p>Isi formulir untuk melihat pratinjau kartu biodata secara langsung.</p>
+    </header>
+
+    <main class="main-container">
+        <form action="#" method="get">
+            <h2>Panel Kontrol</h2>
+
+            <p>
+                <label for="input-nama-hewan">Nama Hewan Peliharaan:</label>
+                <input type="text" id="input-nama-hewan" name="nama_hewan" placeholder="Contoh: Miko">
+            </p>
+
+            <p>
+                <label for="input-jenis-hewan">Jenis Hewan:</label>
+                <input list="jenis-peliharaan" id="input-jenis-hewan" name="jenis_hewan" placeholder="Pilih atau ketik jenis...">
+                <datalist id="jenis-peliharaan">
+                    <option value="Kucing"></option>
+                    <option value="Anjing"></option>
+                    <option value="Kelinci"></option>
+                    <option value="Burung"></option>
+                </datalist>
+            </p>
+
+            <p>
+                <label for="input-usia-hewan">Usia (Tahun):</label>
+                <input type="number" id="input-usia-hewan" name="usia_hewan" min="0" max="30" placeholder="Contoh: 2">
+            </p>
+            
+            <p>
+                <label for="input-hobi">Hobi/Karakteristik Singkat:</label>
+                <textarea id="input-hobi" name="hobi" rows="3" placeholder="Contoh: Suka tidur di bawah sinar matahari, sangat manja."></textarea>
+            </p>
+
+            <p>
+                <button type="submit" disabled>Simpan Kartu (Non-fungsional)</button>
+            </p>
+        </form>
+
+        <article class="pet-card-preview">
+            <h2>Area Pratinjau Kartu</h2>
+            <div class="card-content">
+                <h3 id="preview-nama">Nama Hewan Di Sini</h3>
+                <p>
+                    **Jenis:** <span id="preview-jenis">-- Jenis Hewan --</span>
+                </p>
+                <p>
+                    **Usia:** <span id="preview-usia">--</span> Tahun
+                </p>
+                <hr>
+                <h4>Hobi & Karakteristik</h4>
+                <p id="preview-hobi">
+                    Hobi dan karakteristik hewan peliharaan Anda akan muncul di sini secara real-time.
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; UTS Project | Live Preview Generator | Reevan Azepha Islamy Iskandar | 4524210083</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
